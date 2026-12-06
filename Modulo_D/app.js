@@ -1,6 +1,6 @@
 function calcular() {
-    var salario = document.getElementById('salario')
-    var reajuste = document.getElementById('reajuste')
+    var salario = document.getElementById('isalario')
+    var reajuste = document.getElementById('ireajuste')
 
     var sal = Number(salario.value)
     var rea = Number(reajuste.value)
@@ -9,7 +9,7 @@ function calcular() {
     if (preco_final == 0){
         preco_final = 0
     }
-    document.write(`Preço final foi de ${preco_final}`)
+    window.alert(`Preço final foi de ${preco_final}`)
 
 }
 

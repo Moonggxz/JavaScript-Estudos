@@ -1,18 +1,118 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reajuste de salario</title>
     <script src="app.js"></script>
-</head>
-<body>
-    <label>Salario</label>
-    <input type="number" name="" id="salario">
-    <label>Reajuste em porcentagem</label>
-    <input type="number" name="" id="reajuste">
-    <button onclick="calcular()" onmouseenter="expressar_botao()" onmouseout="sair_botao()" id="botao01">Calcular</button>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
 
-    
+        body {
+            width: 100%;
+            height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1em;
+            background-color: rgb(165, 165, 165);
+        }
+
+        span {
+            font-weight: bolder;
+        }
+
+        .container {
+            background-color: gray;
+            margin-top: 15px;
+            display: grid;
+            grid-template-columns: auto 90vw auto;
+            grid-auto-rows: 50px;
+            gap: 10px;
+        }
+
+        #salario {
+            gap: 20px;
+            font-weight: bolder;
+            color: aliceblue;
+            background-color: black;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            grid-area: 1 / 2 / span 1 / 2;
+        }
+
+        #reajuste {
+            background-color: black;
+            border-radius: 8px;
+            color: aliceblue;
+            gap: 10px;
+            font-weight: bolder;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            grid-area: 2 / 2 / span 1 / span 1;
+        }
+
+        input[type="number"]::-webkit-outer-spin-button,
+        input[type="number"]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        input[type="number"] {
+            -moz-appearance: textfield;
+            appearance: textfield;
+        }
+
+        #botao {
+            background-color: black;
+            border-radius: 8px;
+            grid-area: 3 / 2 / span 1 / span 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #botao>button {
+            background-color: gray;
+            color: aliceblue;
+            font-weight: bolder;
+            border-left: 3px solid rgb(99, 99, 99);
+            border-radius: 8px;
+            padding: 10px;
+            transition: border-width 0.5s;
+        }
+
+        #botao>button:hover {
+            cursor: pointer;
+            border-left-width: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div id="salario">
+            <label for="isalario">Salario</label>
+            <input type="number" name="" id="isalario" required min="1500">
+        </div>
+
+        <div id="reajuste">
+            <label for="ireajuste"> <span>(Máximo de 25%)</span> Reajuste em porcentagem</label>
+            <input type="number" name="" id="ireajuste" required min="1" max="25">
+        </div>
+        <div id="botao">
+            <button onclick="calcular()" onmouseenter="expressar_botao()" onmouseout="sair_botao()"
+                id="botao01">Calcular</button>
+        </div>
+    </div>
+
+
 </body>
+
 </html>
