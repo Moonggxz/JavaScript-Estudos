@@ -1,13 +1,22 @@
 
 
-/*function cadastrarNome() {
+function cadastrarNome() {
     var inome = document.getElementById('inome').value
 
     if (inome=="moon") {
-        console.log('Que nome bonito')
-    } else {console.log('Que nome sem graça :/')}
-    
-}*/
+        window.alert('Que nome bonito')
+    } else {window.alert('Que nome sem graça :/')}
+}
+function calcularM() {
+    var ivel = document.getElementById('ivel').value
+    var vel = Number(ivel)
 
-var vel = 60.5
-console.log('A velocidade do seu carro é ' + {vel} + 'Km/h')
+    if (vel > 60){
+        window.alert(`Você ultrapassou o limite de 60 Km/h percorrendo ${vel} Km/h\nVocê está multado!`)
+    } 
+
+    else {
+        window.alert`Você está dirigindo muito bem!  ${vel} Km/h`
+    }
+
+}

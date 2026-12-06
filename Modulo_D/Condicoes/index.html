@@ -9,21 +9,37 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
         }
 
+        .formulario {
+            display: flex;
+            flex-flow: column wrap;
+            
+            border: 1px solid black;
+            padding: 10px;
+        }
     </style>
 </head>
 <body>
     
     <main>
-        <form action="" autocomplete="on">
+        <form action="" autocomplete="on" class="formulario">
             <div id="nome">
                 <label for="inome">Digite um Nome: </label>
-                <input type="text" name="" id="inome" minlength="3" maxlength="20">
+                <input type="text" name="" id="inome" minlength="3" maxlength="20" req>
             </div>
 
             <div id="cadastro">
-                <input type="button" value="Cadastrar-se"  onclick="cadastrarNome()">
+                <input type="button" value="Cadastrar-se"  onclick="cadastrarNome()" >
+            </div>
+
+            <div id="vel">
+                <label for="ivel">Velocidade em Km/h</label>
+                <input type="number" name="" id="ivel">
+            </div>
+            <div id="calcularvel">
+                <input type="button" value="calcular" onclick="calcularM()" required>
             </div>
         </form>
     </main>
