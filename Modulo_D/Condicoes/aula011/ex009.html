@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            width: 100%;
+            height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            background-color: green;
+            color: aliceblue;
+        }
+
+        main {
+            margin-top: 10px;
+            display: grid;
+            gap: 10px;
+            grid-template-columns: auto 90vw auto;
+            grid-auto-rows: 50px;
+        }
+
+        main > div#nac {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            grid-area: 1 / 2 / span 1 / span 1;
+        }
+
+        main > #botao {
+            display: block;
+            margin: auto;
+            grid-area: 2 / 2 / span 1 / span 1;
+            width: 100px;
+        }
+
+        div#res {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            text-align: center;
+            grid-area: 3 / 2 / span 1 / span 1;
+        }
+
+
+        div#res > p {
+            font-weight: bolder;
+            padding: 10px;
+            border: 2px solid black;
+            border-left: 3px solid #686868;
+            border-radius: 8px;
+            background-color: gray;
+            transition: border-width 0.5s;
+        }
+
+        div#res > p:hover {
+            cursor: pointer;
+            border-left-width: 10px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Analisador de Passaportes</h1>
+    </header>
+    <main>
+        <div id="nac">
+            <label for="ipais">Onde você mora: </label>
+            <input type="text" name="pais" id="ipais" placeholder="Brasil" required>
+        </div>
+
+        <input type="button" value="Cadastrar" onclick="verificarNac()" id="botao">
+
+        <div id="res">
+        </div>
+    </main>
+
+    <script>
+
+        function verificarNac() {
+            var nacionalidade = document.querySelector('input#ipais').value
+            var res = document.querySelector('div#res')
+
+            if (nacionalidade == 'Brasil') {
+                res.innerHTML = `<p>Você é Brasileiro(a)</p>`
+            }
+            else {
+                res.innerHTML = `<p>Você é Estrangeiro(a)</p>`
+            }
+
+        }
+    </script>
+</body>
+
+</html>

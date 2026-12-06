@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seila</title>
+</head>
+
+<body>
+    <main>
+        <h1>Números</h1>
+        <div id="numero">
+            <label for="inum">Digite um número Entre 0 e 9</label> <br>
+            <input type="number" name="inum" id="inum" min="0" max="9">
+        </div>
+
+        <div id="botao">
+            <input type="button" value="Ver" onclick="acertarNum()">
+        </div>
+
+        <div id="res">
+
+        </div>
+    </main>
+
+    <script>
+        function acertarNum() {
+            var txtnum = document.querySelector('input#inum')
+            var res = document.querySelector('div#res')
+
+            var num = Number(txtnum.value)
+            if (num < 0 || num > 9)
+                res.innerHTML = `<p>Número Invalido!</p>`
+
+            switch (num) {
+                case 1:
+                    res.innerHTML = `<p>Você digitou número Um!</p>`
+        
+            }    
+        }
+    </script>
+</body>
+
+</html>
