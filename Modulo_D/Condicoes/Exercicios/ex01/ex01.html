@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio do dia</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        header h1 {
+
+            color: aliceblue;
+
+        }
+
+        main {
+            display: grid;
+
+            grid-template-columns: auto 60vw auto;
+        }
+
+        #res {
+            
+            box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.445);
+            text-align: center;
+        }
+
+        #res > p {
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        section {
+            
+            background-color: aliceblue;
+            grid-area: 1 / 2 / span 1 / span 1;
+            border-radius: 5px;
+        }
+
+        .foto {
+            margin: 20px;
+            max-width: 200px;
+            border-radius: 50%;
+            border: 3px solid aliceblue;
+            outline: 3px solid black;
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            color: hotpink;
+            font-weight: bolder;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Hora do Dia</h1>
+    </header>
+    <main>
+        <section>
+            <div id="res">
+                <img src="" alt="">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Moonggxz</p>
+    </footer>
+
+    <script>
+        var agora = new Date
+        var hora = agora.getHours()
+        var body = document.querySelector('body')
+
+
+        if (hora >= 6 && hora < 12){
+            res.innerHTML = `<p>Agora são ${hora} hora da manhã Está de dia</p>`
+            res.innerHTML += `<img src="dia.jpg" alt="" class="foto">`
+            body.style.backgroundColor = '#c5bc65'
+        } else if (hora >= 12 && hora < 18) {
+            res.innerHTML = `<p>Agora são ${hora} hora da tarde Está de Tarde</p>`
+            res.innerHTML += `<img src="tarde.jpg" alt="" class="foto">`
+            body.style.backgroundColor = '#4b93fd'
+        } else if (hora >= 18 && hora <= 24) {
+            res.innerHTML = `<p>Agora são ${hora} hora da noite Está de Noite</p>`
+            res.innerHTML += `<img src="noite.jpg" alt="" class="foto">`
+            body.style.backgroundColor = '#121417'
+        } else {
+            res.innerHTML = `<p>Agora são ${hora} hora da noite Está de Madrugada</p>`
+            res.innerHTML += `<img src="madrugada.jpg" alt="" class="foto">`
+            body.style.backgroundColor = '#f1bc59'
+        }
+    </script>
+</body>
+
+</html>

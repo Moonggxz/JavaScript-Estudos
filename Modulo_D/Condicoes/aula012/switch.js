@@ -1,10 +1,13 @@
 var agora = new Date
+var corpo = document.querySelector('body')
 
 var diaSemana = agora.getDay()
 
 switch (diaSemana) {
     case 0:
         console.log('Hoje é um Domingo no dia da Semana!')
+        corpo.style.backgroundColor = 'blue'
+        document.write('<h1 style="display:flex; justify-content:center; align-items:center;">Domingo</h1>')
         break
     case 1:
         console.log('Hoje é uma Segunda-Feira!')

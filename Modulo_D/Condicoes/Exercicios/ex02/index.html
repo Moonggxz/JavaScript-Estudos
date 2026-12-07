@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de Idade</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <header>
+        <h1>Verificador de Idade</h1>
+    </header>
+
+    <main>
+        <div class="formulario">
+            <div id="data">
+                <label for="iano">Ano de Nascimento:</label>
+                <input type="datetime" name="ano" id="iano" required min="1900" max="2026">
+            </div>
+
+            <div id="tsexo">
+                <span>Sexo:</span>
+                <input type="checkbox" id="sexo_m">
+                <label for="sexo_m">Masculino</label>
+
+                <input type="checkbox" id="sexo_f">
+                <label for="sexo_f">Feminino</label>
+            </div>
+
+            <div id="botao">
+                <input type="button" value="Verificar">
+            </div>
+        </div>
+
+    </main>
+    <footer>
+        <p>&copy;Moonggxz</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
