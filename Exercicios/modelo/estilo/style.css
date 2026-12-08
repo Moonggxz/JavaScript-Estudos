@@ -37,6 +37,22 @@ section {
     grid-area: 1 / 2;
 }
 
+#texto {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.foto {
+    max-width: 250px;
+    margin: auto;
+}
+
+#foto {
+    width: 100%;
+}
+
+
 footer {
     color: aliceblue;
     font-weight: bolder;
