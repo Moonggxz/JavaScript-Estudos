@@ -5,9 +5,12 @@ function verificar() {
     var fano = document.querySelector('#iano')
     var res = document.querySelector('div#res')
 
-    if (fano.value.length == 0 || Number(fano.value) > ano) {
+    if (fano.value.length == 0 || Number(fano.value) > ano ) {
         window.alert('Digite o ano correto animal!')
-    } else {
+    } else if (ano - Number(fano.value) > 123) {
+        window.alert('Idade Invalida!')
+    } else
+    {
         var fsex = document.getElementsByName('radsex')
 
         var idade = ano - Number(fano.value)
