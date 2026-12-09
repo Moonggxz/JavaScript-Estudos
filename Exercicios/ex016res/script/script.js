@@ -12,14 +12,20 @@ function calcular() {
         var fim = parseInt(fimtxt.value)
         var passo = parseInt(passotxt.value)
         res.innerHTML = `Contando <br>`
+        if (passo == 0) {
+            alert('Considere Passo Igual a 1')
+            passo = 1
+        }
+
         if (inicio < fim) {
-        for (var c = inicio;c <= fim ; c -= passo) {
-            res.innerHTML += `${c}`
+        for (var c = inicio; c <= fim ; c += passo) {
+            res.innerHTML += `${c} &#128073;`
         }
     } else {
         for (var c = inicio; c >= fim; c -= passo) {
-            res.innerHTML += `${c} `
+            res.innerHTML += `${c} &#128073;`
         }
+        res.innerHTML += `&#127937;`
     }
     }
 

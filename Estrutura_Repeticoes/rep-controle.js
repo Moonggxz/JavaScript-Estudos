@@ -1,6 +1,15 @@
+inicio = 250
+fim = 1
+passo = 2
 
+if (fim > inicio) {
 console.log('Vai Começar')
-for (var c = 4; c >= 1 ; c-- ) {
-    console.log(`${c}º`)
+for (var c = inicio; c <= fim ; c += passo){
+    console.log(`${c}`)
 }
 console.log('Fim')
+} else {
+    for (var c = inicio; c >= fim ; c -= passo) {
+        console.log(`${c}º`)
+    }
+}
