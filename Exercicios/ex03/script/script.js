@@ -3,9 +3,10 @@ var calculou = false
 function calcular() {
     var txtnum = document.querySelector('#txtnum')
     var tabuada = document.getElementById('tabuada')
-   
-
-    if (txtnum.value.length == 0) {
+    
+    if (calculou) {
+        alert('Precisa Limpar primeiro!')
+    } else if (txtnum.value.length == 0) {
         alert('Digite um número!')
     } else {
         var num = Number(txtnum.value)
@@ -14,7 +15,7 @@ function calcular() {
         tabuada.style.borderRadius = '0px 0px 8px 8px'
         tabuada.innerHTML = `Tabuada do Número ${num} De <strong>1 a 10</strong>`
         do {
-            tabuada.innerHTML += `<p>${c} x ${num} = ${num * c}</p>`
+            tabuada.innerHTML += `<p>${c} x ${num} = ${(num * c).toFixed(2)}</p>`
             c++
         } while (c <= 10)
 

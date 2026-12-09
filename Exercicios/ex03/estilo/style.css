@@ -46,6 +46,10 @@ header h1{
     grid-template-columns: auto 85vw auto;
 }
 
+#bloco01 {
+    box-shadow: 2px 1px 8px rgba(0, 0, 0, 0.452);
+}
+
 main div {
     text-align: center;
     padding: 10px;
@@ -81,3 +85,4 @@ main > div > span {
 main > div#tabuada {
     grid-area: 3 / 2 ;
 }
+
