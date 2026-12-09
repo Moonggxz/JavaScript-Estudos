@@ -1,0 +1,83 @@
+@charset "UTF-8";
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+:root {
+    --fundo-principal: #5f5d5d;
+    --texto-principal: #e0eaf3;
+    --letra: #292828;
+}
+
+body {
+    background-color: var(--fundo-principal);
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    background-color: var(--texto-principal);
+    box-shadow: 3px 1px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 0px 0px 8px 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1{
+    color: #292828;
+    padding: 10px;
+}
+
+.fa-calculator {
+    font-size: 1.25em;
+}
+
+.container {
+    
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: auto 85vw auto;
+}
+
+main div {
+    text-align: center;
+    padding: 10px;
+    background-color: var(--texto-principal);
+    gap: 10px;
+    grid-area: 1 / 2 / span 1 / span 1;
+}
+
+main > div#botao {
+    grid-area: 2 / 2 ;
+    
+}
+
+div#botao > input[type='button'] {
+    background-color: var(--texto-principal);
+    border: 2px solid black;
+    font-weight: bolder;
+    border-radius: 10px;
+    padding: 5px;
+    transition: padding 0.75s, background-color 0.75s;
+}
+
+div#botao > input[type='button']:hover {
+    cursor: pointer;
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+main > div > span {
+    font-weight: bolder;
+}
+
+main > div#tabuada {
+    grid-area: 3 / 2 ;
+}
