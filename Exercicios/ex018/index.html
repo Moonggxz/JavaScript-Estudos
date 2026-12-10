@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo</title>
+    <link rel="stylesheet" href="estilo/style.css">
+</head>
+<body>
+    <header>
+        <h1>Modelo</h1>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <div>
+                Número (entre 1 e 100): <input type="number" name="num" id="txtn" max="100" min="1">
+                <input type="button" value="Adicionar" onclick="adicionar()">
+                <input type="button" value="Limpar" onclick="clearArray()">
+            </div>
+
+            <div id="sel">
+                <select name="numeros" id="selnum" size="10" style="width: 300px;">
+
+                </select>
+            </div>
+            <div>
+                <input type="button" value="Calcular" onclick="calcular()">
+            </div>
+
+            <div id="res">
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; Moonggxz</p>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+</html>
