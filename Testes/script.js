@@ -1,1 +1,3 @@
-prompt('Digite um número: ')
+let Fahrenheit = function (){
+    
+}
