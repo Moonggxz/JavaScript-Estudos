@@ -37,6 +37,7 @@ function clearArray() {
 
 let somarArrays = function somar(a) {
     let soma = 0
+    
     for (let valor of a) {
         soma += valor
     }

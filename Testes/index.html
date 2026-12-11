@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medidor de Temperatura</title>
+    <script src="https://kit.fontawesome.com/f8c465e4e1.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="estilo/style.css">
+</head>
+<body>
+    <header>
+        <h1 class="destaque">
+            <i class="fa-solid fa-fire" onmouseenter="hotheader()" onmouseleave="normal()"></i>
+            <span>Medidor de temperatura</span>
+            <i class="fa-solid fa-snowflake" onmouseenter="coldheader()" onmouseout="normal()"></i>
+        </h1>
+        
+    </header>
+
+    <main class="containerp">
+
+        <div class="temperatura">
+            <div>
+                <label for="temptxt">Digite uma temperatura em Celcius para virar grau Farenheit:</label>
+                <input type="number" name="temp" id="temptxt" size="3">
+                <div>
+                <input type="button" value="Calcular" onclick="calcular()">
+                </div>
+            </div>
+
+            
+
+            <div id="res">
+                Resposta Aparecera aqui!:3
+            </div>
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
