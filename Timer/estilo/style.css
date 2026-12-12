@@ -1,0 +1,130 @@
+@charset "UTF-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-flow: column nowrap;
+    background-color: #1a19197e;
+    min-height: 100vh;
+}
+
+header {
+    background-color: antiquewhite;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 1px 3px 8px #00000065;
+    
+}
+
+.container {
+    flex: 1;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: auto 50vw auto;
+
+}
+
+.container > #timer {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    border-radius: 8px;
+    background-color: aliceblue;
+    grid-area: 1 / 2;
+    
+}
+
+#head-time {
+    cursor: pointer;
+    text-shadow: 1px 3px 8px #0000008e;
+    box-shadow: 1px 3px 8px #0000006c;
+    color: bisque;
+    background-color: #8b6b44c4;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    border: 3px solid wheat;
+    border-radius: 5px;
+}
+
+#head-time  .fa-face-kiss-beam {
+    margin-left: 15px;
+    font-size: 1.3em;
+}
+
+
+dialog {
+    position: relative;
+    width: 55vw;
+    height: 30vh;
+    margin: auto;
+    padding: 10px;
+    border: none;
+    opacity: 0.9;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+dialog #menu {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+dialog > #menu > #texto {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+dialog > #menu > div > input[type='button'] {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 8px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    padding: 10px;
+
+    
+    
+}
+
+
+
+footer {
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 10px;
+    color: bisque;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer > a {
+    overflow: hidden;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    color: azure;
+    font-weight: bolder;
+    text-decoration: none;
+    transition: background-color 0.5s, padding 0.5s;
+}
+
+footer > a:hover {
+    color: #d17432ab;
+    padding: 5px;
+    background-color: antiquewhite;
+}
