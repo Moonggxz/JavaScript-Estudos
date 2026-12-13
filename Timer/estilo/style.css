@@ -74,6 +74,11 @@ dialog {
     overflow: hidden;
 }
 
+dialog:open {
+    display: flex;
+    justify-content: center;
+}
+
 dialog #menu {
     display: flex;
     flex-flow: column nowrap;
@@ -81,6 +86,9 @@ dialog #menu {
 }
 
 dialog > #menu > #texto {
+    display: flex;
+    align-items: center;
+    flex-flow: row nowrap;
     flex: 1;
     padding: 10px;
     border: 1px solid black;
