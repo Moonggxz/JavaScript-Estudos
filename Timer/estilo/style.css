@@ -64,8 +64,8 @@ header {
 
 dialog {
     position: relative;
-    width: 55vw;
-    height: 30vh;
+    width: 75vw;
+    height: 50vh;
     margin: auto;
     padding: 10px;
     border: none;
@@ -80,20 +80,50 @@ dialog:open {
 }
 
 dialog #menu {
+    width: 100%;
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
 }
 
 dialog > #menu > #texto {
+    width: 100%;
     display: flex;
+    flex-flow: column nowrap;
     align-items: center;
-    flex-flow: row nowrap;
     flex: 1;
     padding: 10px;
     border: 1px solid black;
     border-radius: 5px;
 }
+
+dialog > #menu > #texto > #timer {
+    display: flex;
+    margin: auto;
+    font-size: 2.5em;
+}
+
+dialog .botaot {
+    display: inline-block;
+    margin-bottom: 30px;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 150px;
+}
+
+dialog .botaot:hover {
+    cursor: pointer;
+}
+
+#botoes {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
 
 dialog > #menu > div > input[type='button'] {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -101,7 +131,8 @@ dialog > #menu > div > input[type='button'] {
     border: none;
     margin-top: 10px;
     cursor: pointer;
-    padding: 10px;
+    height: 30px;
+    width: 100px;
 
     
     
