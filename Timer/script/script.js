@@ -11,7 +11,7 @@ function mostrarTemp() {
 
 
 let intervalo;
-let totalSegundos = 999; 
+let totalSegundos = 3600 * 24 ? 0 : totalSegundos; 
 
 const comecar = function() {
     
